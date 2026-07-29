@@ -1,0 +1,85 @@
+body {
+    background-color: #121212;
+    /* Подключение локального фонового изображения */
+    background-image: url('../img/bg.png');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    color: #ffffff;
+    font-family: 'Arial', sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 60px 20px;
+}
+
+h1 {
+    color: #ff4500;
+    font-size: 42px;
+    margin-bottom: 10px;
+    text-shadow: 0 2px 10px rgba(255, 69, 0, 0.5);
+}
+
+.ip-box {
+    background: rgba(30, 30, 30, 0.85);
+    display: inline-block;
+    padding: 12px 24px;
+    border-radius: 6px;
+    border: 1px solid #333;
+    margin-bottom: 50px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    background-color: rgba(30, 30, 30, 0.9);
+    border: 2px solid #ff4500;
+    border-radius: 12px;
+    width: 260px;
+    padding: 35px 25px;
+    box-shadow: 0 4px 20px rgba(255, 69, 0, 0.15);
+    transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+    backdrop-filter: blur(5px);
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #ff6347;
+    box-shadow: 0 8px 30px rgba(255, 69, 0, 0.35);
+}
+
+.price {
+    font-size: 32px;
+    font-weight: bold;
+    color: #00ff7f;
+    margin: 25px 0;
+    text-shadow: 0 2px 8px rgba(0, 255, 127, 0.3);
+}
+
+.btn {
+    background-color: #ff4500;
+    color: white;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 16px;
+    width: 100%;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+.btn:hover {
+    background-color: #ff6347;
+}
+
+.btn:active {
+    transform: scale(0.98);
+}
